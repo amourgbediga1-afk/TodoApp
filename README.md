@@ -331,6 +331,3 @@ Le `.gitignore` empêche les dossiers `build/` et `.gradle/` d'être envoyés.
 - [ ] Les liens de navigation (Retour) fonctionnent
 
 ---
-
-**Auteur :** [Votre nom]  
-**Année académique :** 2026
