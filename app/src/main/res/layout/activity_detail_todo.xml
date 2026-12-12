@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background"
+    android:padding="18dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Todo List"
+        android:textColor="@color/primary"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:paddingBottom="18dp" />
+
+    <TextView
+        android:id="@+id/textDetailTitre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Titre 1 (Done)"
+        android:textColor="@color/primary"
+        android:textSize="19sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/textDetailDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="02 nov a 09h31"
+        android:textColor="@color/text_secondary"
+        android:textSize="14sp"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/textDetailStatut"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Statut : Done"
+        android:textColor="@color/accent"
+        android:textSize="13sp"
+        android:textStyle="italic"
+        android:layout_marginTop="2dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Description :"
+        android:textStyle="bold"
+        android:textColor="@color/primary"
+        android:layout_marginTop="18dp"
+        android:layout_marginBottom="6dp" />
+
+    <TextView
+        android:id="@+id/textDetailDescription"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:text="Lorem ipsum..."
+        android:background="@drawable/dashed_border"
+        android:gravity="top"
+        android:lineSpacingExtra="10dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp">
+
+        <Button
+            android:id="@+id/btnModifier"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Modifier" />
+
+        <Button
+            android:id="@+id/btnSupprimer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Supprimer"
+            android:backgroundTint="#C0392B" />
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnRetour"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Retour"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/text_secondary" />
+
+</LinearLayout>

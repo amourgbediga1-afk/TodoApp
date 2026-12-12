@@ -1,0 +1,9 @@
+# Fichiers générés par Android Studio / Gradle
+.idea/
+*.iml
+.gradle/
+local.properties
+build/
+captures/
+.externalNativeBuild/
+.cxx/
